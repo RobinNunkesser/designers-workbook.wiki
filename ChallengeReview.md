@@ -1,1 +1,0 @@
-Ergebnisse des "Challenge Reviews"

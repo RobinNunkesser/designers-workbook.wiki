@@ -10,11 +10,11 @@
 - [2–2 Search for Meaning](Meaning)
 - [2–3 Frame Opportunities](Opportunities)
 #### 3 Ideation
-- [3–1 Generate Ideas]() 
-- [3–2 Refine Ideas]()
+- [3–1 Generate Ideas](Ideas) 
+- [3–2 Refine Ideas](RefinedIdeas)
 #### 4 Experimentation
-- [4–1 Make Prototypes]() 
-- [4–2 Get Feedback]()
+- [4–1 Make Prototypes](Prototypes) 
+- [4–2 Get Feedback](Feedback)
 #### 5 Evolution
-- [5–1 Track Learnings]()
-- [5–2 Engage Others]()
+- [5–1 Track Learnings](Learnings)
+- [5–2 Engage Others](Evolution)
