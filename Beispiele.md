@@ -1,8 +1,10 @@
-# Listen / Tabellen
+# Listen 
 
 THOUGHTS, CONSTRAINTS, BARRIERS
 -------------------------------
 Lorem ipsum
+
+# Tabellen
 
 DREAMS/THINGS I WISH WOULD EXIST | HOW MIGHT WE...
 -------------------------------- | ---------------
