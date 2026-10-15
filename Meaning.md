@@ -1,10 +1,9 @@
 # 2-2: Search for Meaning (Insights)
 
-> **Ziel:** Post-its clustern, gemeinsame Themen und emotionale Treiber identifizieren und 2 bis 3 tiefgehende *Insights* (Erkenntnisse) formulieren.
+<details>
+<summary><strong>💡 Anleitung: Was unterscheidet einen Fakt von einem echten Insight? (Klicken zum Ausklappen)</strong></summary>
 
----
-
-## 1. Leitfragen & Anleitung
+> **Ziel dieses Schritts:** Post-its clustern, gemeinsame Themen und emotionale Treiber identifizieren und 2 bis 3 tiefgehende *Insights* (Erkenntnisse) formulieren.
 
 ### Was ist ein echter *Insight*?
 - **Kein Fakt:** Ein Fakt beschreibt nur, was ist (*„Studierende lernen oft spät abends“*).
@@ -12,11 +11,13 @@
 - **Die Insight-Formel:**
   > *„Der Nutzer tut / wünscht sich [Verhalten/Wunsch], aber in Wirklichkeit kämpft er mit [unerwarteter Konflikt / Angst / Motivation], weil [tiefere Ursache].“*
 
+</details>
+
 ---
 
-## 2. Dokumentation / Schablone
+# Dokumentation: Cluster & Insights
 
-### A. Cluster & Themenfelder (*Affinity Diagram*)
+## A. Cluster & Themenfelder (*Affinity Diagram*)
 Fügen Sie hier ein Foto oder einen Screenshot Ihres geclusterten Post-it-Boards ein:
 
 ![Affinity Clustering](./artifacts/affinity_clustering.png)
@@ -26,36 +27,31 @@ Fügen Sie hier ein Foto oder einen Screenshot Ihres geclusterten Post-it-Boards
 2. **Cluster 2:** [z. B. Informationsüberflutung & Tool-Müdigkeit]
 3. **Cluster 3:** [z. B. Mangel an Verbindlichkeit und Struktur]
 
----
+## B. Unsere 3 Kern-Insights
 
-### B. Unsere 3 Kern-Insights
-
-#### Insight 1:
+### Insight 1:
 > **Beobachtung:** [Was Menschen tun oder sagen]
 > 
 > **Erkenntnis (Warum):** [Was das tiefere, emotionale oder praktische Motiv ist]
 
-#### Insight 2:
+### Insight 2:
 > **Beobachtung:** ...
 > 
 > **Erkenntnis (Warum):** ...
 
-#### Insight 3:
+### Insight 3:
 > **Beobachtung:** ...
 > 
 > **Erkenntnis (Warum):** ...
 
----
-
-### C. Tiefere Nutzerbedürfnisse (*Needs*)
+## C. Tiefere Nutzerbedürfnisse (*Needs*)
 Welche menschlichen Grundbedürfnisse müssen wir adressieren?
 - Nicht: *„Sie brauchen eine App mit Notifications.“*
 - Sondern: *„Sie brauchen psychologische Sicherheit und das Gefühl, mit ihren Problemen nicht allein zu sein.“*
 
 ---
 
-## 3. Definition of Done
-
+### Definition of Done (Vor dem Meilenstein prüfen)
 - [ ] Mindestens 2–3 echte Insights formuliert (gehen über banale Fakten hinaus).
 - [ ] Post-it-Clustering ist dokumentiert und visualisiert.
 - [ ] Tiefere emotionale/funktionale Bedürfnisse sind klar herausgearbeitet.

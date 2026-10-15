@@ -1,24 +1,25 @@
 # 5-2: Engage Others (Pitch & Roadmap)
 
-> **Ziel:** Die gesamte Reise von der Challenge über Nutzer-Insights bis zum validierten Prototyp als überzeugende Consulting-Story verpacken und eine Umsetzungs-Roadmap skizzieren.
+<details>
+<summary><strong>💡 Anleitung: Der Storytelling-Bogen im Consulting (Klicken zum Ausklappen)</strong></summary>
+
+> **Ziel dieses Schritts:** Die gesamte Reise von der Challenge über Nutzer-Insights bis zum validierten Prototyp als überzeugende Consulting-Story verpacken und eine Umsetzungs-Roadmap skizzieren.
+
+### Der Consulting-Pitch (Heldenreise):
+1. **Challenge:** Ausgangsproblem & Relevanz.
+2. **Empathie:** Für wen lösen wir das? (Persona & Schmerzpunkt).
+3. **Insight:** Das unerwartete „Warum“ (der Wendepunkt).
+4. **Lösung:** Unser Konzept & Prototyp.
+5. **Validierung:** Was sagen echte Nutzer? Beweise statt Behauptungen!
+6. **Ausblick:** Roadmap & Business Case.
+
+</details>
 
 ---
 
-## 1. Leitfragen & Anleitung
+# Dokumentation: Abschlusspräsentation & Roadmap
 
-Im IT-Consulting ist eine brillante Idee wertlos, wenn Stakeholder und Kunden nicht dafür begeistert werden können. Ein erfolgreicher Design-Thinking-Pitch folgt der klassischen Heldenreise:
-
-```
-[1. Challenge]      [2. Empathie]        [3. Insight]         [4. Lösung]         [5. Validierung]
-Ausgangsproblem --> Wer leidet wie? --> Das unerwartete  --> Unser Konzept --> Echte Nutzer
-                    (Persona)            "Warum" (Aha!)      (Prototyp)       haben es getestet!
-```
-
----
-
-## 2. Dokumentation / Schablone
-
-### A. Der Storytelling-Bogen für die Abschlusspräsentation
+## A. Der Storytelling-Bogen für die Abschlusspräsentation
 
 1. **Der Aufhänger (Hook):**
    [Welche überraschende Zahl, welches emotionale Zitat oder welche Anekdote weckt sofort Interesse?]
@@ -38,11 +39,7 @@ Ausgangsproblem --> Wer leidet wie? --> Das unerwartete  --> Unser Konzept --> E
 6. **Der Ausblick (Call to Action):**
    [Was ist der nächste Schritt?]
 
----
-
-### B. Umsetzungs-Roadmap (Nächste Schritte)
-
-Skizzieren Sie die Phasen für eine echte technische und organisatorische Umsetzung:
+## B. Umsetzungs-Roadmap (Nächste Schritte)
 
 | Phase | Zeithorizont | Fokus & Deliverables |
 | :--- | :--- | :--- |
@@ -50,9 +47,7 @@ Skizzieren Sie die Phasen für eine echte technische und organisatorische Umsetz
 | **Pilotierung (Phase 2)** | [z. B. Monat 4–6] | Rollout an Testgruppe / Pilotkunden, Messung von KPIs |
 | **Skalierung (Phase 3)** | [z. B. ab Monat 7] | Vollständige Integration in bestehende IT-Systeme |
 
----
-
-### C. Consulting-Reflexion: Machbarkeit & Wirtschaftlichkeit
+## C. Consulting-Reflexion: Machbarkeit & Wirtschaftlichkeit
 - **Technologische Machbarkeit (*Feasibility*):**
   - Welche Schnittstellen, Systeme oder Architekturen werden benötigt?
   - Wo liegen technische Risiken?
@@ -61,8 +56,7 @@ Skizzieren Sie die Phasen für eine echte technische und organisatorische Umsetz
 
 ---
 
-## 3. Definition of Done
-
+### Definition of Done (Vor dem Meilenstein prüfen)
 - [ ] Vollständiger Storytelling-Bogen für die Präsentation ausgearbeitet.
 - [ ] 3-Phasen-Roadmap (MVP $\rightarrow$ Pilot $\rightarrow$ Skalierung) skizziert.
 - [ ] Machbarkeit und Wirtschaftlichkeit (die anderen beiden Design-Thinking-Dimensionen) reflektiert.

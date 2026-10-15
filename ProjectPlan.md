@@ -1,22 +1,23 @@
 # 0-2: Create a Project Plan
 
-> **Ziel:** Rollen im Team verteilen, Meilensteine zeitlich verankern und klare Spielregeln für die Zusammenarbeit definieren.
+<details>
+<summary><strong>💡 Anleitung & Rollenbeschreibungen (Klicken zum Ausklappen)</strong></summary>
 
----
+> **Ziel dieses Schritts:** Rollen im Team verteilen, Meilensteine zeitlich verankern und klare Spielregeln für die Zusammenarbeit definieren.
 
-## 1. Leitfragen & Anleitung
-
-Ein erfolgreiches Design-Thinking-Team profitiert von klaren Verantwortlichkeiten:
-- **Facilitator / Scrum Master:** Achtet auf Methoden, Timeboxing und Agenda.
+### Kernrollen im Design-Thinking-Team:
+- **Facilitator / Moderator:** Achtet auf Methoden, Timeboxing und Agenda.
 - **User Research Lead:** Koordiniert Interviews, Tester-Rekrutierung und Kontaktaufnahme.
-- **Documentation / Scribe:** Sorgt für die laufende Pflege dieses Wikis und das Sichern von Fotos/Erkenntnissen.
+- **Dokumentation & Git:** Sorgt für die laufende Pflege dieses Wikis und das Sichern von Fotos/Erkenntnissen.
 - **Prototyping Lead:** Koordiniert Werkzeuge, Materialien und den Bau von Mockups/Prototypen.
 
+</details>
+
 ---
 
-## 2. Dokumentation / Schablone
+# Dokumentation: Projektplan
 
-### A. Team & Rollenverteilung
+## A. Team & Rollenverteilung
 
 | Rolle | Name | Hauptverantwortung |
 | :--- | :--- | :--- |
@@ -25,13 +26,13 @@ Ein erfolgreiches Design-Thinking-Team profitiert von klaren Verantwortlichkeite
 | **Dokumentation & Git** | [Name] | Wiki-Pflege, Bildmaterial, Protokolle |
 | **Prototyping Lead** | [Name] | Erstellung von Dummies, Wireframes, Tests |
 
-### B. Arbeitsvereinbarungen & Tools
+## B. Arbeitsvereinbarungen & Tools
 - **Meeting-Rhythmus:** [z. B. Wöchentlich Dienstags 14:00 Uhr (Präsenz) + 15-Min-Discord-Check-in am Freitag]
 - **Kommunikationskanal:** [z. B. Teams / Discord / WhatsApp]
 - **Kollaboratives Whiteboard:** [Link zu Miro- / FigJam-Board einfügen]
 - **Repository / Wiki:** [Link zum Repository]
 
-### C. Meilensteinplan
+## C. Meilensteinplan
 
 | Meilenstein | Geplantes Datum | Verantwortlich | Status |
 | :--- | :--- | :--- | :--- |
@@ -44,8 +45,7 @@ Ein erfolgreiches Design-Thinking-Team profitiert von klaren Verantwortlichkeite
 
 ---
 
-## 3. Definition of Done
-
+### Definition of Done (Vor dem Meilenstein prüfen)
 - [ ] Jedes Teammitglied hat eine klar zugewiesene Kernrolle.
 - [ ] Kollaborations-Tools (Board, Chat, Repo) sind aufgesetzt und alle haben Zugriff.
 - [ ] Meilensteintermine sind mit dem Vorlesungskalender abgeglichen.

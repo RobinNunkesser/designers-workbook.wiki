@@ -1,20 +1,22 @@
 # 2-1: Tell Stories
 
-> **Ziel:** Die individuellen Beobachtungen im Team teilen, gemeinsame Muster finden und die Zielgruppe in einer greifbaren Persona und User Journey zum Leben erwecken.
+<details>
+<summary><strong>💡 Anleitung: Von Geschichten zu Personas & Journeys (Klicken zum Ausklappen)</strong></summary>
 
----
+> **Ziel dieses Schritts:** Die individuellen Beobachtungen im Team teilen, gemeinsame Muster finden und die Zielgruppe in einer greifbaren Persona und User Journey zum Leben erwecken.
 
-## 1. Leitfragen & Anleitung
-
+### Vorgehensweise:
 - **Storytelling im Team:** Jedes Teammitglied erzählt 5 Minuten lang die eindrücklichste Geschichte aus seinen Interviews. Die anderen schreiben auf Post-its mit: Gelb = Fakten, Grün = Bedürfnisse, Rosa = Frustrationen.
 - **Persona erstellen:** Keine fiktive Märchenfigur, sondern eine Synthese aus den *echten* befragten Personen.
 - **User Journey Map:** Den bisherigen Ablauf des Nutzers visualisieren: Wo liegt der tiefste Frustrationspunkt (*Pain Point*)?
 
+</details>
+
 ---
 
-## 2. Dokumentation / Schablone
+# Dokumentation: Persona & User Journey
 
-### A. Primäre Persona: [Name der Persona]
+## A. Primäre Persona: [Name der Persona]
 
 ```
 +-------------------------------------------------------------------------+
@@ -26,7 +28,7 @@
 ```
 
 - **Ziele & Motivationen:**
-  - Was will Lisa wirklich erreichen?
+  - Was will die Person wirklich erreichen?
   - Was treibt sie an?
 - **Größte Frustrationen (*Pain Points*):**
   - Woran scheitert sie aktuell?
@@ -34,11 +36,7 @@
 - **Typisches Verhalten & Umfeld:**
   - Welche Tools nutzt sie bereits? Wie sieht ihr Alltag aus?
 
----
-
-### B. User Journey Map (Der aktuelle Weg des Nutzers)
-
-Skizzieren Sie den Ablauf eines Nutzers von Anfang bis Ende:
+## B. User Journey Map (Der aktuelle Weg des Nutzers)
 
 | Phase | 1. Problem tritt auf | 2. Erster Lösungsversuch | 3. Der Frustrationspunkt | 4. Vorläufiges Ende |
 | :--- | :--- | :--- | :--- | :--- |
@@ -52,8 +50,7 @@ Fügen Sie hier gerne ein Foto oder einen Export Ihres Boards ein:
 
 ---
 
-## 3. Definition of Done
-
+### Definition of Done (Vor dem Meilenstein prüfen)
 - [ ] Das Team hat alle Interviewgeschichten gemeinsam reflektiert.
 - [ ] Eine fundierte Persona mit echten Zitaten und klaren Schmerzpunkten ist erstellt.
 - [ ] Die Journey Map identifiziert mindestens einen klaren Tiefpunkt im aktuellen Ablauf.
